@@ -941,7 +941,6 @@ Item {
       GridView {
         id: grid
         objectName: "drawerGrid"
-        cacheBuffer: 4000
         anchors.top: header.bottom
         anchors.left: parent.left
         anchors.right: parent.right
